@@ -1,7 +1,7 @@
 CHANGELOG QNote
 ===========================
 
-RELEASE 0.15.0 - ...
+RELEASE 0.15.0 - Dec 01, 2026
 - Add read-only access API for other Thunderbird add-ons (see ThunderAI)
 - Add copy/paste/delete keyboard shortcuts (#98)
 - Fix extension breaks Search in Thunderbird (#118)
