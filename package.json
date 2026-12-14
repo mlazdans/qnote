@@ -4,9 +4,6 @@
   "private": true,
   "description": "QNote addon from Thunderbird",
   "main": "index.js",
-  "dependencies": {
-    "typescript": "^5.5.4"
-  },
   "scripts": {
     "build": "node build.mjs && tsc",
     "watch": "node build.mjs --watch",
@@ -17,7 +14,6 @@
   "license": "GPL-3.0-or-later",
   "devDependencies": {
     "adm-zip": "^0.6.1",
-    "eslint-config-prettier": "^9.1.0",
-    "ts-loader": "^9.5.1"
+    "typescript": "^7.0.2"
   }
 }
