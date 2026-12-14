@@ -1,6 +1,14 @@
 CHANGELOG QNote
 ===========================
 
+RELEASE 0.16.0 - ....
+- Updated compatibility for TB163, TB164
+- Requires Thunderbird 148 or newer
+- Note attached to message is now sanitized
+- Note text is now always wrapped in <pre> tag
+- Remove custom column from search dialog
+- Fix "Treat text as HTML" option being ignored
+
 RELEASE 0.15.0 - Dec 01, 2026
 - Add read-only access API for other Thunderbird add-ons (see ThunderAI)
 - Add copy/paste/delete keyboard shortcuts (#98)

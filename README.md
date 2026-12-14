@@ -17,8 +17,8 @@
 This is the source code repository for the Thunderbird [QNote](https://addons.thunderbird.net/en-US/thunderbird/addon/qnote/) extension.
 
 <p>
-	<img src="https://img.shields.io/badge/QNote-v0.15.0-brightgreen">
-	<img src="https://img.shields.io/badge/Thunderbird-v68.2.0%20--%20162.x-brightgreen">
+	<img src="https://img.shields.io/badge/QNote-v0.16.0-brightgreen">
+	<img src="https://img.shields.io/badge/Thunderbird-v68.2.0%20--%20164.x-brightgreen">
 </p>
 
 # Features
