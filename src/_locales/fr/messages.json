@@ -292,5 +292,20 @@
 	},
 	"autoClose": {
 		"message": "Fermer automatiquement"
+	},
+	"external.access.fieldset": {
+		"message": "Accès depuis d’autres extensions"
+	},
+	"external.access.descr": {
+		"message": "Les extensions ci-dessous ont demandé l’autorisation d’accéder à vos notes (en lecture seule). Vos notes ne sont partagées qu’avec les extensions que vous autorisez."
+	},
+	"external.access.empty": {
+		"message": "Aucune extension n’a encore demandé d’accès."
+	},
+	"external.access.remove": {
+		"message": "Retirer"
+	},
+	"external.access.request": {
+		"message": "L’extension « $1 » souhaite accéder à vos notes QNote (en lecture seule).\n\nVous pourrez modifier ce paramètre ultérieurement dans les options de QNote."
 	}
 }
