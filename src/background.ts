@@ -439,9 +439,19 @@ class QNoteExtension {
 	}
 
 	applyTemplate(t: string, data: INoteData): string {
+		let text = data.text ?? "";
+		if(!this.prefs.treatTextAsHtml){
+			text = text
+				.replace(/&/g, "&amp;")
+				.replace(/</g, "&lt;")
+				.replace(/>/g, "&gt;")
+				.replace(/"/g, "&quot;")
+				.replace(/'/g, "&#39;");
+		}
+
 		return t
-			.replace("{{ qnote_date }}", dateFormatWithPrefs(this.prefs, data.ts))
-			.replace("{{ qnote_text }}", data.text ?? "")
+			.replace("{{ qnote_date }}", () => dateFormatWithPrefs(this.prefs, data.ts))
+			.replace("{{ qnote_text }}", () => `<pre>${text}</pre>`)
 		;
 	}
 

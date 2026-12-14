@@ -9,12 +9,22 @@ function attachToMessage(reply: AttachToMessageReplyData | undefined) {
 		return;
 	}
 
+	// Default sanitizer config strips "class", which the template relies on
+	const sanitizer = new Sanitizer();
+	sanitizer.allowAttribute("class");
+
 	if (reply.prefs.messageAttachTop) {
-		document.body.insertAdjacentHTML("afterbegin", '<div class="qnote-insidenote qnote-insidenote-top">' + reply.html + "</div>");
+		const el = document.createElement("div");
+		el.className = "qnote-insidenote qnote-insidenote-top";
+		el.setHTML(reply.html, { sanitizer });
+		document.body.prepend(el);
 	}
 
 	if (reply.prefs.messageAttachBottom) {
-		document.body.insertAdjacentHTML("beforeend", '<div class="qnote-insidenote qnote-insidenote-bottom">' + reply.html + "</div>");
+		const el = document.createElement("div");
+		el.className = "qnote-insidenote qnote-insidenote-bottom";
+		el.setHTML(reply.html, { sanitizer });
+		document.body.append(el);
 	}
 
 	document.querySelectorAll(".qnote-insidenote").forEach(el => {

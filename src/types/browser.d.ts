@@ -1,4 +1,3 @@
-import 'thunderbird-webext-browser';
 import { IQNoteFileAPI } from '../modules-exp/QNoteFile.mts';
 import { IXNoteFileAPI } from '../modules-exp/XNoteFile.mts';
 import { ILegacyAPI, IQAppAPI, IQPopupAPI } from '../modules-exp/api.mts';
@@ -27,6 +26,10 @@ declare global {
 	}
 
 	class MozXULElement extends XULElement{
+	}
+
+	interface Element {
+		setHTML(html: string, options?: { sanitizer?: Sanitizer }): void
 	}
 
 	class MozWindow extends Window {

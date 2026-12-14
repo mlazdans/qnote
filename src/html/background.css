@@ -3,6 +3,12 @@
 	white-space: pre !important;
 } */
 
+/* Note text is wrapped in <pre> by applyTemplate() */
+.qnote-insidenote pre {
+	white-space: pre-wrap;
+	margin: 0;
+}
+
 /* Reduce svg image size because it occupies too much space in column */
 #qnoteButton > img, .qnote-column > img {
 	width: 16px;
